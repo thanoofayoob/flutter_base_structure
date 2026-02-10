@@ -1,0 +1,19 @@
+{
+  "@@locale": "en",
+  "appTitle": "Clean Home",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "homeTitle": "Home",
+  "@homeTitle": {
+    "description": "Title for the Home Page"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Text shown when loading"
+  },
+  "pressButton": "Press the button to fetch post",
+  "@pressButton": {
+    "description": "Text shown when no post is loaded"
+  }
+}
