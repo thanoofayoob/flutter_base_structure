@@ -78,6 +78,24 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
     borderLight: Color(0xFF374151), // gray700
   );
 
+  // Custom Theme Configuration (Ocean/Purple Aesthetic)
+  static const AppColorsExtension customTheme = AppColorsExtension(
+    brandPrimary: Color(0xFF6366F1), // Indigo 500
+    brandSecondary: Color(0xFF818CF8), // Indigo 400
+    backgroundMain: Color(0xFF0F172A), // Slate 900
+    backgroundSurface: Color(0xFF1E293B), // Slate 800
+    backgroundAlt: Color(0xFF334155), // Slate 700
+    textPrimary: Color(0xFFF8FAFC), // Slate 50
+    textSecondary: Color(0xFF94A3B8), // Slate 400
+    textHint: Color(0xFF64748B), // Slate 500
+    successMain: Color(0xFF10B981), // Emerald 500
+    errorMain: Color(0xFFEF4444), // Red 500
+    errorBackground: Color(0xFF450A0A), // Red 950
+    warningMain: Color(0xFFF59E0B), // Amber 500
+    warningBackground: Color(0xFF451A03), // Amber 950
+    borderLight: Color(0xFF475569), // Slate 600
+  );
+
   @override
   ThemeExtension<AppColorsExtension> copyWith({
     Color? brandPrimary,

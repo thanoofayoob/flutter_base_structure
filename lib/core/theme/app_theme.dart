@@ -95,4 +95,37 @@ class AppTheme {
     inputDecorationTheme: _buildInputDecorationTheme(AppDimens()),
     extensions: [AppColorsExtension.dark, AppTypographyExtension.dark],
   );
+
+  static final customTheme = ThemeData(
+    useMaterial3: true,
+    colorScheme: ColorScheme.fromSeed(
+      seedColor: AppColorsExtension.customTheme.brandPrimary,
+      brightness: Brightness.dark, // The custom theme is dark-based
+      primary: AppColorsExtension.customTheme.brandPrimary,
+      secondary: AppColorsExtension.customTheme.brandSecondary,
+      surface: AppColorsExtension.customTheme.backgroundSurface,
+      onSurface: AppColorsExtension.customTheme.textPrimary,
+      onSurfaceVariant: AppColorsExtension.customTheme.textSecondary,
+    ),
+    textTheme: TextTheme(
+      displayLarge: AppTypographyExtension.dark.headerLarge,
+      headlineMedium: AppTypographyExtension.dark.headerMedium,
+      titleLarge: AppTypographyExtension.dark.titleLarge,
+      titleSmall: AppTypographyExtension.dark.titleMedium,
+      bodyMedium: AppTypographyExtension.dark.bodyRegular,
+      labelMedium: AppTypographyExtension.dark.caption,
+      labelSmall: AppTypographyExtension.dark.labelMicro,
+    ),
+    appBarTheme: AppBarTheme(
+      centerTitle: true,
+      backgroundColor: AppColorsExtension.customTheme.backgroundSurface,
+      foregroundColor: AppColorsExtension.customTheme.textPrimary,
+      elevation: 0,
+    ),
+    elevatedButtonTheme: _buildElevatedButtonTheme(AppDimens()),
+    cardTheme: _buildCardTheme(AppDimens()),
+    inputDecorationTheme: _buildInputDecorationTheme(AppDimens()),
+    // We inject the custom colors, but re-use the dark typography metrics
+    extensions: [AppColorsExtension.customTheme, AppTypographyExtension.dark],
+  );
 }
